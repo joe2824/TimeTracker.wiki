@@ -12,7 +12,7 @@ siehe die [README im Repo](https://github.com/joe2824/TimeTracker#readme).
 | [Arbeitszeit-Check](Arbeitszeit-Check) | § 3 ArbZG, 24-Wochen-Prognose, Umkehrpunkt, Warnstufen, Grenzen |
 | [Pausen und Regeln](Pausen-und-Regeln) | Automatischer Pausenabzug (4 h / 6 h), Abwesenheitsregeln |
 | [Zeitwächter-Abgleich](Zeitwaechter-Abgleich) | LOGA-Report einlesen, Nachträge planen, Sonderfälle |
-| [Chef-Modus](Chef-Modus) | Abgabe-Kontrolle über Outlook COM, warum ohne Stunden |
+| [Vorgesetzten-Modus](Vorgesetzten-Modus) | Teams anlegen, per Link einladen, Abgabe der Monatsberichte sehen |
 | [Server betreiben](Server-betreiben) | Container, Umgebungsvariablen, Signatur prüfen, DEFAULT_SERVER |
 | [Releases](Releases) | Release-Skript, stabiler Kanal und Beta-Kanal |
 | [Datenablage](Datenablage) | Welche Datei wo liegt, Jahre löschen |

@@ -1,18 +1,20 @@
-# Chef-Modus
+# Vorgesetzten-Modus
 
 Für alle, die ein Team führen und die Monatsberichte ihrer Mitarbeiter an einer Stelle sehen
-möchten. Mit dem Chef-Modus legst du ein Team an, lädst Mitglieder per Link ein und siehst im
+möchten. Mit dem Vorgesetzten-Modus legst du ein Team an, lädst Mitglieder per Link ein und siehst im
 Tab **Team**, wer seinen Bericht für einen Monat schon gesendet hat – und wer noch nicht.
 
 ## Was du brauchst
 
 - **Ein Konto** in TimeTracker (Einstellungen → Konto). Dort werden dein Team, der
   Beitritts-Link und die eingegangenen Berichte gespeichert.
-- Deine Mitglieder brauchen **kein eigenes Konto**. Ihnen genügt der Beitritts-Link.
+- Deine Mitglieder brauchen **kein eigenes Konto**. Ihnen genügt der Beitritts-Link. Hat ein
+  Mitglied ein Konto, gilt die Mitgliedschaft auf allen seinen Geräten und bleibt nach dem
+  Abmelden bestehen.
 
 ## Einschalten
 
-**Einstellungen → Team**, Karte **Chef-Modus**: Schalter **„Team-Tab anzeigen“** einschalten.
+**Einstellungen → Team**, Karte **Vorgesetzten-Modus**: Schalter **„Team-Tab anzeigen“** einschalten.
 Oben erscheint dann der Tab **Team**. Ausschalten blendet den Tab nur aus – dein Team und alle
 Berichte bleiben erhalten.
 
@@ -82,13 +84,14 @@ Darunter wählst du den **Monat**; voreingestellt ist der Vormonat. Die Liste l�
 
 Unter **Einstellungen → Team → Verwalter** lädst du per eigenem Link eine weitere Person ein,
 die das Team mit dir betreut – etwa eine Stellvertretung. Verwalter sehen Mitglieder und
-Berichte und können fast alles, was du auch kannst. Nur du als Chef kannst
+Berichte und können fast alles, was du auch kannst. Nur du als
+Vorgesetzte oder Vorgesetzter kannst
 
 - das Team löschen,
 - Verwalter einladen oder entfernen,
-- die Chef-Rolle übergeben.
+- die Leitung übergeben.
 
-**Chef-Rolle übergeben**: Ein Verwalter wird zum Chef, du selbst wirst Verwalter und behältst
+**Leitung übergeben**: Ein Verwalter übernimmt die Leitung, du selbst wirst Verwalter und behältst
 deinen Zugang. Als Verwalter kannst du die Betreuung eines Teams über **Verwaltung abgeben**
 beenden.
 
